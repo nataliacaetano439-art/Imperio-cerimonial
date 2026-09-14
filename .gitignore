@@ -1,0 +1,12 @@
+# Dependências instaladas localmente
+node_modules/
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+
+# Arquivos gerados pelo sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/

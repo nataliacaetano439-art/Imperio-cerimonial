@@ -1,0 +1,10 @@
+{
+  "name": "Imperial Cerimonial",
+  "short_name": "Cerimonial",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f7fb",
+  "theme_color": "#6d4aff",
+  "lang": "pt-BR",
+  "icons": []
+}
